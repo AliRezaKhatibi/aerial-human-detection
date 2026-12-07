@@ -9,7 +9,7 @@
 [![Ultralytics](https://img.shields.io/badge/Ultralytics-YOLO-111F68?logo=ultralytics&logoColor=white)](https://www.ultralytics.com/)
 [![CUDA](https://img.shields.io/badge/CUDA-Enabled-76B900?logo=nvidia&logoColor=white)](https://developer.nvidia.com/cuda-zone)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2EA44F.svg)](LICENSE)
-[![Status](https://img.shields.io/badge/Status-Active%20Development-F59E0B.svg)](#project-status)
+[![Status](https://img.shields.io/badge/Status-Active%20Development-F59E0B.svg)](#-project-status)
 
 **A research-driven computer vision system for detecting and tracking people in aerial videos captured by drones, UAVs, and elevated cameras.**
 
@@ -19,7 +19,7 @@ The project is designed around difficult real-world conditions such as **tiny ta
 [Features](#-key-features) ·
 [Architecture](#-system-architecture) ·
 [Installation](#-installation) ·
-[Usage](#-usage) ·
+[Quick start](#-quick-start) ·
 [Roadmap](#-roadmap)
 
 </div>
